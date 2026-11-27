@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Refugee Work Authorization in Kenya</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="wrap"><div class="acct" id="acct"></div><div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 58V28a22 22 0 0 1 44 0v30z" fill="#fff"/><path d="M22 50v-6q0-6 6-6h6q8 0 8-7v-3" fill="none" stroke="#0b1b3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="50" r="3.5" fill="#0b1b3f"/><circle cx="42" cy="23" r="6.5" fill="#ffb81c"/><path d="M38.8 23.2l2.2 2.2 4.2-4.6" fill="none" stroke="#0b1b3f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h1>Refugee Work Authorization</h1></div><p class="sub">Your path to legal work in Kenya, one step at a time.</p><p>A practical checklist for refugees and the employers who hire them: what permission you need, what to get first, and how to get paid.</p><ol class="route" aria-label="The route to work"><li>Register</li><li>Work permit</li><li>Tax and contract</li><li>Get paid</li></ol><div id="modes"></div></div></header>
+<main id="app"></main>
+<script src="script.js"></script>
+</body>
+</html>
